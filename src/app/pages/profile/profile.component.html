@@ -1,0 +1,94 @@
+<mat-card >
+    <h2>
+        Your profile details
+       
+    </h2> 
+   
+    <mat-card-content>
+        <div class="bootstrapwrapper">
+            <div class="container">
+                <div class="container text-center">
+                    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAHwAfAMBIgACEQEDEQH/xAAbAAEAAwEAAwAAAAAAAAAAAAAABAUGAwECB//EADoQAAICAQEDCAYIBwEAAAAAAAABAgMEEQUhUQYSIjFBYXHBEyMyUpGxFUJEgZKTodEkM2JjcvDxFP/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A+4AAAAAAAAArc/a9OLJ1wXpbV1pPRLxZWS2/lt9GFKXDmt+YGlBQUcoJ87TIpi1xremn3MusfIqyalZTNSi/0A6gAAAAAAAAAAAABX7azHi4ulb0ss3RfBdrLAzXKOblnRh2QrXxb/4BVAAqBN2VmPDyk236ObSmvMhADdAj7Pm7MGib3t1rXx0JBFAAAAAAAAAAAMzyig456l2Sgn8zTFZt3DeRjKyta2Vb9OK7QMwACoAErZ2JLMyo16dBb5vggNPs2DhgY8X18xN/fvJIW4EUAAAAAAAAAAAEXMz8fEXrbOl7kd7Km7lBNtqiiMVxm9fkBKz9iV3ydmNJVTe9xa6L/YrJbFzovdXGXeprzPL25mt+1WvCA+m833q/wAdKNg5E5eunGuPc9WXuHi1YlXo6Y6Ltfa33me+nM33ofgPaG3suL6Sqmu+LXmBpgVGNt6ixqN8JVPit8S1hOFkVKuSlF9TT1TA9gAAAAAAACm2xtV0t4+M/WfWn7vcu8s827/z4ltq64xbXj2GMbcm3J6t72+ICTcm3Jtt722+s8AFQAAAAANCThZt2HZzq5dF+1B9TIwA2eHlV5dEba3ufWn1p8DuZrk7e4ZkqdejZF7u9f6zSkUAAAAAVvKCfN2dKPvzivPyMuaLlM/4Wlf3PJmdAAAqAAAAAAAAJWy5+j2jjy/rS+O7zNgYrFemVQ+FkX+qNqRQAAAABXbex534OtcXKVcudoutrqfzMsbors3ZGPlNzjrVY/rR6n4oDLAsr9iZlWvMUbY8YvR/BkG2i6r+bVOH+UWio5gAAAAAO1WLkXaeipslr2qO4ssbYN02nkTjXHgt8v2AhbLolfnUqMW1GSlJ8EjXnDExKcSvmUw0Xa31vxO5FAAAAAAAAAABznRTP26q5eMUzm8DDf2Wj8tEgAR1gYa+y0flo6Qoqh7FUI+EUjoAAAAAAAAAP/9k="
+                        alt="" class="profile-image">
+                    <h1 class="mt20">
+
+                        {{login.getUser().firstName}} {{login.getUser().lastName}}
+
+                    </h1>
+                    <table class="table text-center">
+
+                        <tr>
+
+                            <td>USER NAME</td>
+                            <td>{{login.getUser().username}}</td>
+
+                        </tr>
+                        <tr>
+
+                            <td>ID</td>
+                            <td>{{login.getUser().id}}</td>
+
+                        </tr>
+                        <tr>
+
+                            <td>Phone Number</td>
+                            <td>{{login.getUser().phoneNumber}}</td>
+
+                        </tr>
+                        <tr>
+
+                            <td>Email ID</td>
+                            <td>{{login.getUser().email}}</td>
+
+                        </tr>
+                        <tr>
+
+                            <td>About User</td>
+                            <td>{{login.getUser().aboutUser}}</td>
+
+                        </tr>
+                        <tr>
+
+                            <td>Email ID</td>
+                            <td>{{login.getUser().email}}</td>
+
+                        </tr>
+                        <tr>
+
+                            <td>Profile</td>
+                            <td>{{login.getUser().authorities[0].authority}}</td>
+
+                        </tr>
+                        <tr>
+
+                            <td>Acount Status</td>
+                            <td>{{login.getUser().active?"ACTIVE":"NOT ACTIVE"}}</td>
+
+                        </tr>
+
+
+                       
+
+                    </table>
+
+
+
+                </div>
+
+
+
+            </div>
+        </div>
+
+
+    </mat-card-content>
+    <mat-card-actions class="text-center" >
+       <button mat-raised-button color="primary">UPDATE</button>
+       
+       <button mat-raised-button color="accent">SHARE</button>
+
+
+
+
+    </mat-card-actions>
+</mat-card>

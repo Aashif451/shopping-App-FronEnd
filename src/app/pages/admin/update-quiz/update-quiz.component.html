@@ -1,0 +1,97 @@
+<mat-card>
+    <h1>Update Quiz</h1>
+
+
+
+    <div class="container">
+
+        <div class="row ">
+
+
+            <div class="col-md-8 offset-md-2">
+
+                <form *ngIf="quizData" (submit)="updateQuiz()">
+                    <mat-form-field class="w100" appearance="fill">
+                        <mat-label>
+                            Enter title
+                        </mat-label>
+                        <input type="text"
+                        [(ngModel)]="quizData.title"
+                         name="title" placeholder="enter here" matInput />
+                    </mat-form-field>
+                    <mat-form-field class="w100" appearance="fill">
+                        <mat-label>
+                            Enter Discription
+                        </mat-label>
+                        <textarea type="text"
+                        [(ngModel)]="quizData.description"
+                         name="description" placeholder="enter here" matInput rows="5"></textarea>
+                    </mat-form-field>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <!-- max mark -->
+                            <mat-form-field class="w100" appearance="fill">
+                                <mat-label>
+                                    Maximum Marks
+                                </mat-label>
+                                <input type="text"
+                                [(ngModel)]="quizData.MaxMark"
+                                 name="MaxMark" placeholder="enter here" matInput />
+                            </mat-form-field>
+
+
+                        </div>
+                        <div class="col-md-6">
+                            <!-- number of question 14.2 -->
+                            <mat-form-field class="w100" appearance="fill">
+                                <mat-label>
+                                    Number of question
+                                </mat-label>
+                                <input type="text"
+                                [(ngModel)]="quizData.numberOfQuestion" 
+                                name="numberOfQuestion" placeholder="enter here" matInput />
+                            </mat-form-field>
+
+
+                        </div>
+                        <section class="example-section">
+                            <mat-slide-toggle
+                                class="example-margin"
+                                name="active"
+                                [(ngModel)]="quizData.active" 
+                                >
+                              Publish status
+                            </mat-slide-toggle>
+                          </section>
+                          <!-- category select  -->
+                          <mat-form-field appearance="fill">
+                            <mat-label>Category</mat-label>
+                            <mat-select  name="category" [(ngModel)]="categories.cid">
+                              <mat-option *ngFor="let c of categories" [value]="c">
+                                {{c.title}}
+                              </mat-option>
+                            </mat-select>
+                          </mat-form-field>
+                          <div class="container text-center">
+
+                            <button mat-raised-button color="accent">update</button>
+                          </div>
+
+
+
+
+                    </div>
+
+
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+
+
+{{ quizData | json }}
+
+</mat-card>
